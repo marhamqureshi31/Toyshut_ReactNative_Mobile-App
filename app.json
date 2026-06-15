@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Toyshut",
+    "slug": "Toyshut",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/burger-menu/All Products.png",
+    "scheme": "toyshut",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/burger-menu/All Products.png",
+        "backgroundImage": "./assets/burger-menu/All Products.png",
+        "monochromeImage": "./assets/burger-menu/All Products.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/burger-menu/All Products.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/burger-menu/All Products.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
